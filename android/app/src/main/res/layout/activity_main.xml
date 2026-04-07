@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/game_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!--
+        Phase 2: GameSurfaceView will be added here programmatically.
+        Phase 3: Virtual D-pad / touch button overlay will be layered on top.
+    -->
+
+</FrameLayout>

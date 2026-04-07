@@ -1,0 +1,14 @@
+# Android build outputs
+/build/
+app/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Local SDK path (machine-specific)
+local.properties
+
+# Gradle caches
+.gradle/
